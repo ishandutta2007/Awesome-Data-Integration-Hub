@@ -42,65 +42,18 @@ Contributions welcome! Open a PR to add/update entries. Keep descriptions factua
 
 ## SaaS/Hosted Platforms
 
-
-
-- **[Workato](https://workato.com)**  
-
-  Enterprise automation and iPaaS leader uniting low-code recipe builders, 1,200+ pre-built ERP/CRM/database connectors, API management, and AI agent orchestration.
-
-
-
-- **[Zapier](https://zapier.com)**  
-
-  No-code automation hub connecting 7,000+ web applications with multi-step workflows, webhooks, tables, interfaces, and AI-powered routing for business and operations teams.
-
-
-
-- **[Make (formerly Integromat)](https://make.com)**  
-
-  Visual no-code/low-code integration platform featuring an interactive node-based scenario builder, complex JSON/API transformations, iterators, and 1,800+ app modules.
-
-
-
-- **[MuleSoft Anypoint Platform (Salesforce)](https://mulesoft.com)**  
-
-  Enterprise integration and API-led connectivity suite linking legacy ERPs, databases, mainframes, and SaaS clouds with centralized governance and reuse.
-
-
-
-- **[Boomi Enterprise Platform](https://boomi.com)**  
-
-  Cloud-native iPaaS uniting low-code application and data integration, B2B/EDI trading partner management, master data hub, and Rivery ELT pipelines.
-
-
-
-- **[Fivetran](https://fivetran.com)**  
-
-  Managed ELT data movement hub offering 500+ automated, zero-maintenance connectors syncing SaaS apps, ERPs, and databases into cloud warehouses and lakehouses.
-
-
-
-- **[Airbyte Cloud](https://airbyte.com)**  
-
-  Hosted edition of the open-source ELT hub featuring 400+ pre-built connectors, AI-assisted Connector Builder, Change Data Capture (CDC), and flat-rate capacity pricing.
-
-
-
-- **[Tray.ai (formerly Tray.io)](https://tray.ai)**  
-
-  Composable enterprise iPaaS and AI integration hub enabling technical and business teams to orchestrate complex multi-API workflows, data transformations, and embedded integrations.
-
-
-
-- **[Pipedream](https://pipedream.com)**  
-
-  Developer-first serverless integration platform combining 2,000+ pre-built app triggers/actions with custom Node.js, Python, Go, and Bash code steps.
-
-
-
-- **[MongoDB Atlas Integration Hub & Partner Ecosystem](https://mongodb.com)**  
-
-  Centralized cloud integration hub connecting MongoDB Atlas clusters with Apache Kafka, Confluent, Fivetran, Airbyte, AWS EventBridge, and BI/AI connectors.
+| Product | Description | Pricing (Starting Paid Tier) | Free Tier / Trial Limits | Company Size (Valuation / Revenue) |
+| :--- | :--- | :--- | :--- | :--- |
+| **[MuleSoft Anypoint Platform (Salesforce)](https://mulesoft.com)** | Enterprise integration and API-led connectivity suite linking legacy ERPs, databases, mainframes, and SaaS clouds with centralized governance and reuse. | Starts at $2,000/month (billed annually, $24,000/yr) | 30-day free trial (access to integration, API management, and design center with restricted vCores and request limits) | ~$135B market cap (Salesforce parent; ~$45.3B TTM revenue) |
+| **[MongoDB Atlas Integration Hub & Partner Ecosystem](https://mongodb.com)** | Centralized cloud integration hub connecting MongoDB Atlas clusters with Apache Kafka, Confluent, Fivetran, Airbyte, AWS EventBridge, and BI/AI connectors. | Flex tier starts at ~$0.011/hr ($8–$30/month max); Dedicated M10 starts at ~$0.08/hr (~$57–$60/month) | Free forever M0 tier: 512 MB storage, shared RAM/vCPU, no automated backups | ~$19B–$21B market cap (~$2.78B TTM revenue) |
+| **[Workato](https://workato.com)** | Enterprise automation and iPaaS leader uniting low-code recipe builders, 1,200+ pre-built ERP/CRM/database connectors, API management, and AI agent orchestration. | Workato Pro starts at $75/month (scales up to $1,275/month by credit tier) | Free forever plan: one-time grant of 50,000 credits for evaluation and testing | $5.7B valuation (~$150M–$190M est. ARR) |
+| **[Fivetran](https://fivetran.com)** | Managed ELT data movement hub offering 500+ automated, zero-maintenance connectors syncing SaaS apps, ERPs, and databases into cloud warehouses and lakehouses. | $5/month minimum base charge per standard connection (1–1M MAR), ~$500 per 1M MAR | Free forever plan: up to 500,000 Monthly Active Rows (MAR), 3,500 activation MAR, 5,000 model runs/month, 15-min syncs | $5.6B valuation (~$300M+ ARR) |
+| **[Zapier](https://zapier.com)** | No-code automation hub connecting 7,000+ web applications with multi-step workflows, webhooks, tables, interfaces, and AI-powered routing for business and operations teams. | Professional starts at $19.99/month billed annually ($29.99/month monthly) for 750 tasks | Free forever plan: 100 tasks/month, 2-step Zaps only, 15-min polling interval, 1 user, core apps only | $5B valuation (~$310M est. ARR) |
+| **[Boomi Enterprise Platform](https://boomi.com)** | Cloud-native iPaaS uniting low-code application and data integration, B2B/EDI trading partner management, master data hub, and Rivery ELT pipelines. | Pay-As-You-Go starts at $99/month + ~$0.05 per Boomi Message | 30-day free trial of the full platform (core integration, mapping, and basic API management) | ~$3B–$4B valuation ($500M+ ARR) |
+| **[Airbyte Cloud](https://airbyte.com)** | Hosted edition of the open-source ELT hub featuring 400+ pre-built connectors, AI-assisted Connector Builder, Change Data Capture (CDC), and flat-rate capacity pricing. | Standard tier starts at $10–$20/month (credit-based) | 14-day free trial with 400 credits (~100 GB of standard data syncs) | $1.5B valuation (~$10M–$20M est. revenue) |
+| **[Tray.ai (formerly Tray.io)](https://tray.ai)** | Composable enterprise iPaaS and AI integration hub enabling technical and business teams to orchestrate complex multi-API workflows, data transformations, and embedded integrations. | Pro plans start around $500–$595/month | Free-to-start tier: one-time $100 starter credit (~30,000 tasks or 100 HCUs) with no time limit | $600M valuation (~$70M–$71M est. revenue) |
+| **[Make (formerly Integromat)](https://make.com)** | Visual no-code/low-code integration platform featuring an interactive node-based scenario builder, complex JSON/API transformations, iterators, and 1,800+ app modules. | Core plan starts at $9–$12/month billed annually ($10.59–$16/month monthly) for 10,000 credits | Free forever plan: 1,000 credits/month, max 2 active scenarios, 15-min interval, 5 MB file limit, 5-min timeout | >$100M acquisition by Celonis (~$50M–$100M est. ARR) |
+| **[Pipedream](https://pipedream.com)** | Developer-first serverless integration platform combining 2,000+ pre-built app triggers/actions with custom Node.js, Python, Go, and Bash code steps. | Startup plan starts at $99/month billed annually ($150/month monthly) for 10,000 credits | Free forever dev plan: daily credit cap, max 750 seconds/day test runtime, restricted active workflows | Acquired by Workday (~$3M–$3.5M est. ARR pre-acquisition) |
 
 
 
